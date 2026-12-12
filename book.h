@@ -1,3 +1,8 @@
+// 1. 본인이름학번의 네임스페이스
+// -본인이름학번 네임스페이스 예: 이름이 김프로이고 학번이 3727500일 경우 KimPro3727500
+// using 지시자는 cpp파일에서는 영역 { block } 안에서 사용, 헤더파일엔 using 지시자는 사용하지 않고 네임스페이스 지정자를 사용합니다.
+// -using 지시자 예: { using namespace std; cout << "Enter your id: "; }
+// -네임스페이스 지정자 예: std::cout << "Enter your id: ";
 #pragma once
 #include <iostream>
 #include <string>
